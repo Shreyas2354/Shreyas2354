@@ -1,18 +1,52 @@
-# 💫 About Me:
-Aspiring Data Analyst and Data Science undergraduate with hands-on experience in Python-based data <br>analysis, EDA, and Power BI dashboards. Interested in solving real-world problems using data. Experienced in <br>data cleaning, preprocessing, exploratory analysis, and reporting through academic projects . Strong foundation in <br>database, statistics, and analytical problem-solving, with a keen interest in data-driven decision making. 
+# Hi, I'm Mudhalkar Shreyas 👋
 
+**B.Tech CSE (Data Science) '27, CMR Engineering College, Hyderabad — building AI/ML projects with Python, FastAPI and Streamlit.**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mudhalkar-shreyas) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mudhalkarshreyas23@gmail.com) 
+AI fresher (2027) — built an AI agent with FastAPI + Gemini and a semantic-search system using Sentence Transformers, FAISS and ChromaDB. Currently learning LLM generation and RAG step by step, through projects.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Shreyas2354&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Shreyas2354&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shreyas2354&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+📍 Hyderabad, India · 🎓 Graduating September 2027 · 📧 mudhalkarshreyas23@gmail.com · 🔗 [LinkedIn](https://www.linkedin.com/in/mudhalkar-shreyas) · 💻 [LeetCode](https://leetcode.com/u/Shreyas2305/)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Shreyas2354&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Proof — projects with numbers
+
+### 🔍 [AI Research Paper Finder](https://github.com/Shreyas2354/AI_Research_Paper_Finder)
+Semantic search over **1,894 arXiv papers** using Sentence Transformers (`all-MiniLM-L6-v2`), **FAISS, ChromaDB, BM25, Reciprocal Rank Fusion** and cross-encoder reranking.
+- Evaluated on 15 hand-labelled queries: **Precision@5 0.613 · Recall@5 0.472 · MRR 0.900**
+- BM25 fastest at **8.2 ms**; hybrid + reranking compared honestly in the repo
+- Retrieval / semantic search only — no LLM answer generation claimed
+
+### 🤖 [AI-Agent](https://github.com/Shreyas2354/AI-Agent)
+AI agent built with **FastAPI + Gemini API**, with Wikipedia, Weather and Calculator tools.
+- Workflow: **Plan → Tool → Observe → Answer**
+
+### 💳 [Credit Card Fraud Detection](https://github.com/Shreyas2354/CreditCardFraudDetection)
+Random Forest (100 trees) on **10,000 transactions**, deployed on Streamlit.
+- Test set 2,000: **Accuracy 99.4% · Fraud Precision 1.00 · Recall 0.61 · F1 0.76**
+- Live app: https://creditcardfrauddetection12.streamlit.app/
+
+### 😴 [Smart-Sleep Insights](https://github.com/Shreyas2354/SmartSleep-Insights)
+Sleep-insights web app built with **Next.js, React, TypeScript, Tailwind and Genkit**.
+
+---
+
+## 🛠️ Tech I actually use
+
+**Languages:** Python, SQL (MySQL), JavaScript / TypeScript, C
+**AI / ML:** scikit-learn, Pandas, NumPy, Matplotlib, Plotly, Sentence Transformers, FAISS, ChromaDB, BM25
+**Building & deploying:** FastAPI, Streamlit, Next.js, React, Gemini API, Vercel, Render
+
+## 🏅 Certifications
+
+- Google AI Essentials
+- Introduction to Generative AI Studio
+- Python Programming — IBM
+- Deloitte Data Analytics Job Simulation
+
+## 🌱 Currently learning
+
+LLMs and Generative AI, gradually — fundamentals first, then projects. Next: one complete RAG project with an LLM generation layer, then ReAct, LangGraph and Agentic AI.
+
+---
+
+*Open to AI / Data Science / Python internships and fresher roles — Hyderabad first, remote India next.*
