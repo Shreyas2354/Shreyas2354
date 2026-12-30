@@ -22,8 +22,8 @@
 
 | Project | What it does | Proof | Links |
 |---|---|---|---|
-| 🔍 **[AI Research Paper Finder](https://github.com/Shreyas2354/AI_Research_Paper_Finder)** | Semantic search over arXiv papers — Sentence Transformers, FAISS, ChromaDB, BM25, RRF + cross-encoder reranking | **1,894 papers** · Precision@5 **0.613** · MRR **0.900** on 15 hand-labelled queries | [Code](https://github.com/Shreyas2354/AI_Research_Paper_Finder) |
-| 🤖 **[AI-Agent](https://github.com/Shreyas2354/AI-Agent)** | AI agent with FastAPI + Gemini and Wikipedia, Weather & Calculator tools — Plan → Tool → Observe → Answer | Working tool-using agent, built end to end | [Code](https://github.com/Shreyas2354/AI-Agent) · [Live](https://ai-agent-rose.vercel.app) |
+| 🔍 **[AI Research Paper Finder](https://github.com/Shreyas2354/AI_Research_Paper_Finder)** | Semantic search over arXiv papers — Sentence Transformers, FAISS, ChromaDB, BM25, RRF + cross-encoder reranking | **1,894 papers** · Precision@5 **0.613** · MRR **0.900** on 15 hand-labelled queries | [Code](https://github.com/Shreyas2354/AI_Research_Paper_Finder) · [Live demo](https://ai-research-paper-finder-shreyas.streamlit.app/) |
+| 🤖 **[AI-Agent](https://github.com/Shreyas2354/AI-Agent)** | AI agent with FastAPI + Gemini and Wikipedia, Weather & Calculator tools — Plan → Tool → Observe → Answer | Working tool-using agent, built end to end | [Code](https://github.com/Shreyas2354/AI-Agent) · [Live](https://ai-agent-alpha-eight.vercel.app) |
 | 💳 **[Credit Card Fraud Detection](https://github.com/Shreyas2354/CreditCardFraudDetection)** | Random Forest fraud detection, deployed on Streamlit | **10,000 transactions** · Accuracy **99.4%** · F1 **0.76** on 2,000 test rows | [Code](https://github.com/Shreyas2354/CreditCardFraudDetection) · [Live demo](https://creditcardfrauddetection12.streamlit.app/) |
 | 😴 **[Smart-Sleep Insights](https://github.com/Shreyas2354/SmartSleep-Insights)** | Sleep-insights web app — Next.js, React, TypeScript, Tailwind, Genkit | Full web app, deployed | [Code](https://github.com/Shreyas2354/SmartSleep-Insights) · [Live](https://smart-sleep-insights.vercel.app) |
 
